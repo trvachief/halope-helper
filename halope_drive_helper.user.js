@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Halope Karte Drive Helper
-// @namespace    https://github.com/YOUR_USERNAME/halope-helper
+// @namespace    https://github.com/trvachief/halope-helper
 // @version      0.1.0
 // @description  カルテシステム(halope)と連動して、初診/再診の判定からGoogleドライブのフォルダ作成までを自動化
 // @author       k
@@ -14,8 +14,8 @@
 // @connect      script.google.com
 // @connect      script.googleusercontent.com
 // @run-at       document-idle
-// @updateURL    https://raw.githubusercontent.com/YOUR_USERNAME/halope-helper/main/halope_drive_helper.user.js
-// @downloadURL  https://raw.githubusercontent.com/YOUR_USERNAME/halope-helper/main/halope_drive_helper.user.js
+// @updateURL    https://raw.githubusercontent.com/trvachief/halope-helper/main/halope_drive_helper.user.js
+// @downloadURL  https://raw.githubusercontent.com/trvachief/halope-helper/main/halope_drive_helper.user.js
 // ==/UserScript==
 
 /* eslint-disable no-undef */
